@@ -1,39 +1,47 @@
-# 简历生成器 (Resume Builder)
+# Resume Builder
 
-从 JSON 数据生成个人简历网页。
+Generate personal resume webpages from JSON data.
 
-## 功能
+## Features
 
-- **动态网页版** - 5 种风格可选，适合在线展示
-- **打印版** - 简洁黑白样式，适合导出 PDF
+- **Web Version** - 5 style options, suitable for online display
+- **Print Version** - Clean black & white, ready for PDF export
 
-## 快速开始
+## Quick Start
 
-1. 复制 `resume_template.json` 为新文件（如 `resume.json`）
-2. 填写简历信息
-3. 告诉 Claude Code："帮我生成简历"
-4. 选择风格后自动生成网页
+1. Copy `resume_template.json` to a new file (e.g., `resume.json`)
+2. Fill in your resume information
+3. Tell Claude Code: "generate my resume"
+4. Choose your preferred style and the webpage will be generated automatically
 
-## 风格选择
+## Style Options
 
-### 动态网页版
-| 风格 | 特点 |
-|------|------|
-| 科技风 | 霓虹配色、锐角设计、发光效果 |
-| 赛博朋克风 | 赛博元素、机械感、故障效果 |
-| 简约现代风 | 柔和配色、圆角设计、干净简洁 |
-| 温暖渐变风 | 暖色调、渐变背景、温馨感受 |
-| 暗黑优雅风 | 深色背景、金属质感、低调奢华 |
+### Web Version
+| Style | Description |
+|-------|-------------|
+| Tech | Neon colors, sharp angles, glow effects |
+| Cyberpunk | Cyber elements, mechanical feel, glitch effects |
+| Minimal | Soft colors, rounded corners, clean layout |
+| Warm Gradient | Warm tones, gradient background, cozy feel |
+| Dark Elegant | Dark background, metallic texture, luxurious |
 
-### 打印版
-- 简洁黑白 - 标准商务样式
+### Print Version
+- Clean Black & White - Standard business style
 
-## 文件结构
+## File Structure
 
 ```
-├── resume_template.json   # 简历模板
-├── resume.json           # 你的简历数据
-├── resume.html           # 动态网页版
-├── resume_print.html     # 打印版
-└── photo.jpg             # 照片（可选）
+├── resume_template.json   # Resume template
+├── resume.json            # Your resume data
+├── resume.html            # Web version
+├── resume_print.html      # Print version
+└── photo.jpg              # Photo (optional)
 ```
+
+## Usage with Claude Code
+
+This project includes a Claude Code skill (`.claude/skills/resume-builder/SKILL.md`) that automates the resume generation process. Just provide your JSON data and choose a style.
+
+## License
+
+MIT
